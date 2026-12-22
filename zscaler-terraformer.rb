@@ -1,31 +1,31 @@
 class ZscalerTerraformer < Formula
   desc "CLI tool to generate terraform files from existing ZPA and ZIA"
   homepage "https://github.com/zscaler/zscaler-terraformer"
-  version "2.1.23"
+  version "2.1.24"
 
   if OS.mac? && Hardware::CPU.intel?
     url "https://github.com/zscaler/zscaler-terraformer/releases/download/v#{version}/zscaler-terraformer_#{version}_darwin_amd64.zip"
-    sha256 "6a75833f68dd9409e603920392aa93179fcea7b6f2b9f4fbf65bbacafa7017f5"
+    sha256 "39fe3214cf976fd13ae9db31b0daf7261b08da8b9e4415cfec18bf1dafc4091e"
   end
 
   if OS.mac? && Hardware::CPU.arm?
     url "https://github.com/zscaler/zscaler-terraformer/releases/download/v#{version}/zscaler-terraformer_#{version}_darwin_arm64.zip"
-    sha256 "6da048e4dde4345d29f748853ff50c786f14bd864fbbea3a39574ecca1e7d99d"
+    sha256 "6108cadf780204757a315db7ab1460b8407e6ba25618a81a70d19b62575adfa6"
   end
 
   if OS.linux? && Hardware::CPU.intel?
     url "https://github.com/zscaler/zscaler-terraformer/releases/download/v#{version}/zscaler-terraformer_#{version}_linux_amd64.zip"
-    sha256 "aed1aa3b571ce42278e2ce256fcb1a7fdfb45a8ba4ac994b4468e5a5e57e521c"
+    sha256 "44e2e018dbf201ebb7a514505e240b9f4f4a8c51270597abc02d4f2984fa148a"
   end
 
   if OS.linux? && Hardware::CPU.arm? && !Hardware::CPU.is_64_bit?
     url "https://github.com/zscaler/zscaler-terraformer/releases/download/v#{version}/zscaler-terraformer_#{version}_linux_arm.zip"
-    sha256 "c5000a626901a76ef2d70de5dcd4c711bfe2bd0570573b8178edaccd097083de"
+    sha256 "d75aaaf06e586418cadd93a76d287bf3497a8a5e7150d2b36bcf59a54f99ae94"
   end
 
   if OS.linux? && Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
     url "https://github.com/zscaler/zscaler-terraformer/releases/download/v#{version}/zscaler-terraformer_#{version}_linux_arm64.zip"
-    sha256 "ac7d085c2e5468508722efdb740e920a9228e3a344bda5ad418047ea57f8753a"
+    sha256 "8f044a9fcb28ed44cfaba9a0ea66d1b03f28faaecda3d5ef9550b73c43220ee7"
   end
 
   def install
